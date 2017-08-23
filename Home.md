@@ -18,7 +18,7 @@ Android官网:https://developer.android.com/index.html
 
 ----
 
-# ===== Teaching Staff =====
+# Teaching Staff
 
   * **Instructor:** [[http://edin.sysu.edu.cn/~zhgf/|郑贵锋]] |  Email:<zhenggf@mail.sysu.edu.cn>\\
   * TAs:
@@ -31,7 +31,7 @@ Android官网:https://developer.android.com/index.html
 
 ----
 
-# ===== Homework Requirements =====
+# Homework Requirements
   ***Submit Address: ** ftp://my.ss.sysu.edu.cn/~zhgf
   ***Deadline:**  下一次实验课的前一天晚上23:59
   ***Name:**   SID_Name_labX.zip   **(eg: 1430000_陈XX_lab1.zip)**
@@ -47,18 +47,18 @@ Android官网:https://developer.android.com/index.html
 {{::reporttemplate.doc|实验报告模板}}
 ----
 
-# ===== Letures =====
+# Letures
 
 ----
 
-## ==== Week 1 智能手机 & 平台概述 ====
+## Week 1 智能手机 & 平台概述
 
   * Lectures: {{::01_智能手机概述.pdf|}}，{{::02_android平台概述.pdf|}}
 
 ----
 
 
-## ==== Week 2 开发入门 ====
+## Week 2 开发入门
 
   * Lectures: {{::03_开发入门.pdf|}}\\
   * Lab: {{::lab1.zip|}} \\
@@ -67,27 +67,27 @@ Android官网:https://developer.android.com/index.html
 
 
 
-## ==== Week 3 中秋放假 ==== 
+## Week 3 中秋放假
 :-)
 
 ----
 
 
-## ==== Week 4 界面编程上 ====
+## Week 4 界面编程上
   * Lectures: {{::04_界面编程上.pdf|}} \\
   * Lab: {{::实验一.zip|}} (为了不跟后面的实验混淆，我们把**__//上一次//__**实验叫做**__//实验零//__**吧) \\
   * Suggested Code: {{::experimentonedemo.zip|}} （以后每周都会上传前面实验的参考代码，因此大家**只能推迟一周补交**实验报告！）
 
 ------
 
-## ==== Week 5 界面编程下 ====
+## Week 5 界面编程下
   * Lectures: {{::05_界面编程下.pdf|}}\\
   * Lab: {{::实验二.zip|}} \\
   * Suggested Code: {{::experimenttwodemo.zip|}} \\
 
 --------
 
-## ==== Week 6 事件处理 ====
+## Week 6 事件处理
   * Lectures: {{:06事件处理.pdf|}}\\
   * Lab: {{:实验三.zip|}} \\
   * Suggested Code:{{::experimentthreedemo.zip|}}
