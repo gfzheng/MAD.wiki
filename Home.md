@@ -95,45 +95,45 @@ Android官网:https://developer.android.com/index.html
 
 ------
 
-## ==== Week 7  广播事件 ====
+## Week 7  广播事件 
   * Lectures: {{::07_broadcast.pdf|}}\\
   * Lab: {{::实验四.rar|}} \\
   * Suggested Code: {{::experiment4_demo.rar|}}
 
 ------
 
-## ==== Week 8  Widget ====
+## Week 8  Widget 
   * Lectures: {{:08_widget.pdf|}}\\
   * Lab: {{::实验五.zip|}} （注意：要从Widgets设置里面将对应的Widget拖到桌面，才可以看到实验效果。）\\
   * Suggested Code: {{::experiment5demo.zip|}}
 
 ------
 
-## ==== Week 9  服务与多线程上 ====
+## Week 9  服务与多线程上 
   * Lectures: {{:08_服务与多线程.pdf|}}\\
   * Lab: {{:实验六.rar|}} （实验六做两周)\\
   * Suggested Code: {{::experiment6demo.rar|}}
 
 ------
 
-## ==== Week 10  考试周 ====
+##  Week 10  考试周 
   
 
 ------
 
-## ==== Week 11  服务与多线程下 ====
+## Week 11  服务与多线程下 
   * 内容待确定
 
 ------
 
 
-## ==== Week 12  数据存储（一） ====
+## Week 12  数据存储（一） 
   * Lectures: {{:09_数据存储（一）.pdf|}}\\
   * Lab: {{:exp7.zip|}}
 
 ------
 
-## ==== Week 13  数据存储（二） ====
+## Week 13  数据存储（二）
   * Lectures: {{:10_数据存储（二）.pdf|}}\\ 
   * [[http://edin.sysu.edu.cn/~zhgf/sites/default/files/MemberList.zip|例子MemberList]]\\
   * Lab: {{:exp8.zip|}}
@@ -141,7 +141,7 @@ Android官网:https://developer.android.com/index.html
 ----
 
 
-## ==== Week 14  网络访问 ====
+## Week 14  网络访问 
   * Lectures: {{:11_网络访问.pdf|}}\\
   * 例子：{{:networkusage.zip|}}{{:wifidemo.zip|}}{{:bluetoothchat.zip|}}
   * Lab: {{:exp9.zip|}}\\
@@ -149,13 +149,13 @@ Android官网:https://developer.android.com/index.html
 
 ------
 
-## ==== Week 15  Web服务开发 ====
+##  Week 15  Web服务开发 
   * Lectures：{{::12_web服务开发.pdf|}}
   * 例子：{{::identifyingcode.zip|}}
 
 ------
 
-## ==== Week 16  特色开发（NDK，传感器），地图开发 ====
+## Week 16  特色开发（NDK，传感器），地图开发 
   * Lectures：{{:12_特色开发_传感器_.pdf|}}{{::13_地图应用.pptx|}} (13讲中的动图需要在播放模式下查看)
   * Lab: 
       * 实验文档：{{::实验10.1_传感器.zip|}} {{:实验10.2_传感器_地图.zip|}} \\
@@ -164,7 +164,7 @@ Android官网:https://developer.android.com/index.html
 
 ------
 
-# ==== 课程项目说明 ====
+#  课程项目说明 
   * Project: {{::课程项目说明.pdf|}} 
   * 分组名单及展示顺序： {{::android项目分组名单.xls|}} {{::展示顺序.pdf|}}
   * **用户手册**：其实用户手册就是我们平常使用一个软件时给我们的安装教程以及使用说明之类的文件。这里有几个例子：{{::arbowebforestusermanual.pdf|}} {{::genesys_care_mobile_application_user_guide.pdf|}} {{::mobile_app_user_s_guide_acronis.pdf|}}， 以及一些建议：[[http://www.wikihow.com/Create-a-User-Manual|How to Create a User Manual: 12 Steps]]  [[http://www.wikihow.com/Write-User-Manuals|How to Write User Manuals]]。
@@ -177,7 +177,7 @@ Android官网:https://developer.android.com/index.html
 
 ---------
 
-# ==== 期末考试 : ！！！！！！ 重要通知 ！！！！！ ====
+#  期末考试 : ！！！！！！ 重要通知 ！！！！！ 
 
 由于实验室的电脑实在是旧的不可描述，老师一合计，一拍桌子就霸气决定**不用期末考了**！但是终究需要给定一个成绩，因此有以下几点要求：
   - 期末项目**多给两周时间**，即最终的相关文档（程序安装包、用户手册、完整的工程源代码、小组报告以及个人报告等）提交时间为**20周周六（1月14日）24点之前**。
@@ -190,7 +190,7 @@ Android官网:https://developer.android.com/index.html
 ---------
 
 
-# ==== Tips: How to ask questions? ====
+#  Tips: How to ask questions? 
 
 实验课已经正式开始，各位同学在做实验的过程中遇见了各种各样的问题。作为TA，我们有责任给大家解答问题，但是每个人的精力、能力有限，TA很可能在忙其他的事情，TA可能也不懂你的问题，有时候反而会浪费更多的时间，所以水几点关于提问题的建议，与大家共勉~ 
 
