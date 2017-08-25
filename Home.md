@@ -68,23 +68,23 @@ Android官网:https://developer.android.com/index.html
 
 
 
-## Week 3 中秋放假
-:-)
-
-----
-
-
-## Week 4 界面编程上
+## Week 3 界面编程上
   * Lectures: {{::04_界面编程上.pdf|}} \\
   * Lab: {{::实验一.zip|}} (为了不跟后面的实验混淆，我们把**__//上一次//__**实验叫做**__//实验零//__**吧) \\
   * Suggested Code: {{::experimentonedemo.zip|}} （以后每周都会上传前面实验的参考代码，因此大家**只能推迟一周补交**实验报告！）
 
-------
+----
 
-## Week 5 界面编程下
+
+## Week 4 界面编程下
   * Lectures: {{::05_界面编程下.pdf|}}\\
   * Lab: {{::实验二.zip|}} \\
   * Suggested Code: {{::experimenttwodemo.zip|}} \\
+  
+------
+
+## Week 5 国庆节放假
+  :)
 
 --------
 
@@ -109,20 +109,31 @@ Android官网:https://developer.android.com/index.html
 
 ------
 
-## ==== Week 9-10  服务与多线程 ====
+## ==== Week 9  服务与多线程上 ====
   * Lectures: {{:08_服务与多线程.pdf|}}\\
   * Lab: {{:实验六.rar|}} （实验六做两周)\\
   * Suggested Code: {{::experiment6demo.rar|}}
 
 ------
 
-## ==== Week 11  数据存储（一） ====
+## ==== Week 10  考试周 ====
+  
+
+------
+
+## ==== Week 11  服务与多线程下 ====
+  * 内容待确定
+
+------
+
+
+## ==== Week 12  数据存储（一） ====
   * Lectures: {{:09_数据存储（一）.pdf|}}\\
   * Lab: {{:exp7.zip|}}
 
 ------
 
-## ==== Week 12  数据存储（二） ====
+## ==== Week 13  数据存储（二） ====
   * Lectures: {{:10_数据存储（二）.pdf|}}\\ 
   * [[http://edin.sysu.edu.cn/~zhgf/sites/default/files/MemberList.zip|例子MemberList]]\\
   * Lab: {{:exp8.zip|}}
@@ -130,7 +141,7 @@ Android官网:https://developer.android.com/index.html
 ----
 
 
-## ==== Week 13  网络访问 ====
+## ==== Week 14  网络访问 ====
   * Lectures: {{:11_网络访问.pdf|}}\\
   * 例子：{{:networkusage.zip|}}{{:wifidemo.zip|}}{{:bluetoothchat.zip|}}
   * Lab: {{:exp9.zip|}}\\
@@ -138,13 +149,13 @@ Android官网:https://developer.android.com/index.html
 
 ------
 
-## ==== Week 14  Web服务开发 ====
+## ==== Week 15  Web服务开发 ====
   * Lectures：{{::12_web服务开发.pdf|}}
   * 例子：{{::identifyingcode.zip|}}
 
 ------
 
-## ==== Week 15  特色开发（NDK，传感器），地图开发 ====
+## ==== Week 16  特色开发（NDK，传感器），地图开发 ====
   * Lectures：{{:12_特色开发_传感器_.pdf|}}{{::13_地图应用.pptx|}} (13讲中的动图需要在播放模式下查看)
   * Lab: 
       * 实验文档：{{::实验10.1_传感器.zip|}} {{:实验10.2_传感器_地图.zip|}} \\
