@@ -1,18 +1,18 @@
 # 《手机平台应用开发》／《移动应用开发》
 * 2017学年秋季学期
-* 课程时间(1-18)：** 星期四xx节 | xx节 | xx节
-* 理论课课程地点：**xxx
-* 实验课课程地点：**实验中心xxxx
-* 课程内容：**Android应用开发
+* **课程时间(1-18):** 星期二12节 | 34节 | 56节
+* **理论课课程地点:** D302
+* **实验课课程地点：** 实验中心B201
+* **课程内容：** Android应用开发
 
 ## **通知(望大家相互转告)**
-课程QQ交流群：**__543622356__**
+课程QQ交流群：**__648809915__**
 
-Android官方培训课程中文版：http://hukai.me/android-training-course-in-chinese/index.html 
+Android官方培训课程中文版：http://hukai.me/android-training-course-in-chinese/index.html <br>
 Android官网:https://developer.android.com/index.html 
 
 
-## ** Google中国域名开放 **
+## **Google中国域名开放**
   * Google Developers中国网站: https://developers.google.cn/
   * Android开发者官方网站: https://developer.android.google.cn/index.html
   * 快速开发应用的移动平台Firebase: https://firebase.google.cn/
@@ -21,32 +21,32 @@ Android官网:https://developer.android.com/index.html
 
 # Teaching Staff
 
-  * **Instructor:** [[http://edin.sysu.edu.cn/~zhgf/|郑贵锋]] |  Email:<zhenggf@mail.sysu.edu.cn>\\
+  * **Instructor:** [郑贵锋](http://edin.sysu.edu.cn/~zhgf/) |  Email:<zhenggf@mail.sysu.edu.cn>
   * TAs:
-    * 杨覃娟：E_mail:<yangqinj@mail2.sysu.edu.cn>\\
-    * 吴璐璐：E_mail:<wull7@mail2.sysu.edu.cn>\\
-    * 黄小玲：E_mail:<522371814@qq.com>\\
-    * 黎建忠：E_mail:<lijzh9@mail2.sysu.edu.cn>\\
-    * 关  璐：E_mail:<470616724@qq.com>\\
-    * 朱艺昕：E_mail:<1241856804@qq.com>\\
+    * 商家煜：E_mail:<540574928@qq.com>
+    * 郭钧锋：E_mail:<1350600484@qq.com>
+    * 梁炜康：E_mail:<405203818@qq.com>
+    * 卢巧笑：E_mail:<578949351@qq.com>
+    * 丁   昊：E_mail:<490664702@qq.com>
+    * 施   维：E_mail:<1158341873@qq.com>
 
 ----
 
 # Homework Requirements
-  ***Submit Address: ** ftp://my.ss.sysu.edu.cn/~zhgf
-  ***Deadline:**  下一次实验课的前一天晚上23:59
-  ***Name:**   SID_Name_labX.zip   **(eg: 1430000_陈XX_lab1.zip)**
-  ***Hand In:**   Source Code and Lab Report **(PDF required)**
-  ***Format:**
+  * **Submit Address:** ftp://my.ss.sysu.edu.cn/~zhgf
+  * **Deadline:**  下一次实验课的前一天晚上23:59
+  * **Name:**   SID_Name_labX.zip   **(eg: 1530000_陈XX_lab1.zip)**
+  * **Hand In:**   Source Code and Lab Report **(PDF required)**
+  * **Format:**
 注：根目录为文件夹
-   14331111_huashen_lab1 --
+ <pre>   15331111_huashen_lab1 --
                         |
                         --  lab1实验报告.pdf
                         |
                         --  lab1_code（包含项目代码文件）
-\\
-{{::reporttemplate.doc|实验报告模板}}
-----
+</pre>
+ [实验报告模板](https://github.com/gfzheng/MAD/blob/master/Materials/reporttemplate.doc)
+
 
 # Letures
 
@@ -54,15 +54,15 @@ Android官网:https://developer.android.com/index.html
 
 ## Week 1 智能手机 & 平台概述
 
-  * Lectures: {{::01_智能手机概述.pdf|}}，{{::02_android平台概述.pdf|}}
+  * Lectures: <a  href ="https://github.com/gfzheng/MAD/blob/master/Keynotes/01 智能手机.pdf" target="_blank" >01_智能手机概述.pdf</a>, <a  href ="https://github.com/gfzheng/MAD/blob/master/Keynotes/02 平台概述.pdf" onclick="return false;"  >02_android平台概述.pdf</a>
 
 ----
 
-
+<!--
 ## Week 2 开发入门
 
-  * Lectures: {{::03_开发入门.pdf|}}\\
-  * Lab: {{::lab1.zip|}} \\
+  * Lectures:<a href='#'  style="color:gray; text-decoration:none;">03_开发入门.pdf</a> 
+  * Lab:<a href='#'  style="color:gray; text-decoration:none;">lab1.zip</a>  
 
 ----
 
@@ -128,30 +128,23 @@ Android官网:https://developer.android.com/index.html
 
 
 ## Week 12  数据存储（一） 
-  * Lectures: {{:09_数据存储（一）.pdf|}}\\
-  * Lab: {{:exp7.zip|}}
+  * 内容待确定
 
 ------
 
 ## Week 13  数据存储（二）
-  * Lectures: {{:10_数据存储（二）.pdf|}}\\ 
-  * [[http://edin.sysu.edu.cn/~zhgf/sites/default/files/MemberList.zip|例子MemberList]]\\
-  * Lab: {{:exp8.zip|}}
+  * 内容待确定
 
 ----
 
 
 ## Week 14  网络访问 
-  * Lectures: {{:11_网络访问.pdf|}}\\
-  * 例子：{{:networkusage.zip|}}{{:wifidemo.zip|}}{{:bluetoothchat.zip|}}
-  * Lab: {{:exp9.zip|}}\\
-  * Suggested Code: {{:experiment9demo.rar|}}
+  * 内容待确定
 
 ------
 
 ##  Week 15  Web服务开发 
-  * Lectures：{{::12_web服务开发.pdf|}}
-  * 例子：{{::identifyingcode.zip|}}
+  * 内容待确定
 
 ------
 
@@ -176,7 +169,7 @@ Android官网:https://developer.android.com/index.html
 
 
 ---------
-
+-->
 #  期末考试 : ！！！！！！ 重要通知 ！！！！！ 
 
 由于实验室的电脑实在是旧的不可描述，老师一合计，一拍桌子就霸气决定**不用期末考了**！但是终究需要给定一个成绩，因此有以下几点要求：
@@ -194,20 +187,20 @@ Android官网:https://developer.android.com/index.html
 
 实验课已经正式开始，各位同学在做实验的过程中遇见了各种各样的问题。作为TA，我们有责任给大家解答问题，但是每个人的精力、能力有限，TA很可能在忙其他的事情，TA可能也不懂你的问题，有时候反而会浪费更多的时间，所以水几点关于提问题的建议，与大家共勉~ 
 
-* ** What's your question? ** \\
+* **What's your question?** <br/>
 当程序出问题的时候，首先需要去读一下as给出的错误信息是什么。虽然你很可能看不懂，但是先去看一下。 
 
-* ** Search your question on Internet ** \\
-网上肯定有无数的人出现过跟你一样的问题，所以先去网上找答案。直接在网上搜索as给出的错误信息，然后就能出现一大堆的解答。推荐使用[[https://www.google.com.hk/|Google]]搜索，推荐使用**英文**搜索，推荐去 [[https://stackoverflow.com/|Stack Overflow]]搜索。感谢terry同学分享的**SYSUv6-DNS**翻墙方法，需要的同学请戳 [[https://github.com/bazingaterry/SYSUv6-DNS]]； 老D博客跟踪更新host：[[https://laod.cn/hosts/2016-google-hosts.html]].
+* **Search your question on Internet** <br/>
+网上肯定有无数的人出现过跟你一样的问题，所以先去网上找答案。直接在网上搜索as给出的错误信息，然后就能出现一大堆的解答。推荐使用[Google](https://www.google.com.hk)搜索，推荐使用**英文**搜索，推荐去 [Stack Overflow](https://stackoverflow.com)搜索。感谢terry同学分享的**SYSUv6-DNS**翻墙方法，需要的同学请戳 [[https://github.com/bazingaterry/SYSUv6-DNS]]； 老D博客跟踪更新host：[[https://laod.cn/hosts/2016-google-hosts.html]].
 
-* ** Search or ask question in QQ Group ** \\
+* **Search or ask question in QQ Group**  <br/>
 课程交流群中，可能已经有人问过与你相似的问题了，所以可以先去搜索一下群聊天记录。找不到的话，将你的问题描述清楚，在群里询问其他同学，让他们给你解决。
 
-* ** Ask TAs ** \\
+* **Ask TAs**   <br/>
 如果试过了上面的方法，还是没有办法解决，最后的方案才是来找TA。请大家**不要在睡觉/吃饭**的时间来找TA。
 
-* ** Specify your question ** \\
-当你在提问题的时候，尽可能详细描述你的问题，这样方便别人给你解答。\\ 
+* **Specify your question**  <br/>
+当你在提问题的时候，尽可能详细描述你的问题，这样方便别人给你解答。
   * 你使用的工具，操作系统，as版本等相关信息 
   * 你在完成什么内容的实验？
   * 你的关键代码是什么？ 
@@ -215,7 +208,7 @@ Android官网:https://developer.android.com/index.html
   * 你尝试了什么方法？结果如何？ 
   * 当你在截图的时候尽可能完整截图，因为问题很有可能出现的其他的地方。当然还需要考虑到不要被别人抄袭了代码。
 
-* ** Record and understand your solution ** \\
+* **Record and understand your solution** <br/>
 当你成功解决了问题之后，将你的解决方法记录下来，这样下次遇到同样地问题的时候就能够快速解决。除了将问题记录下来以外，最重要的一点是要明白你的解决方法的原理，为什么使用这个方法能够解决你的问题？多问一下为什么，来年找工作就不用愁啦~ :-D 
 
 ------------- 
